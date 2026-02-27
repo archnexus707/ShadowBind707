@@ -1,0 +1,7 @@
+C:\Users\arch_nexus707\Desktop\BYPAZZ\BinderProject\obj\Debug\BinderProject.csproj.AssemblyReference.cache
+C:\Users\arch_nexus707\Desktop\BYPAZZ\BinderProject\obj\Debug\BinderProject.csproj.CoreCompileInputs.cache
+C:\Users\arch_nexus707\Desktop\BYPAZZ\BinderProject\bin\Debug\BinderProject.exe.config
+C:\Users\arch_nexus707\Desktop\BYPAZZ\BinderProject\bin\Debug\BinderProject.exe
+C:\Users\arch_nexus707\Desktop\BYPAZZ\BinderProject\bin\Debug\BinderProject.pdb
+C:\Users\arch_nexus707\Desktop\BYPAZZ\BinderProject\obj\Debug\BinderProject.exe
+C:\Users\arch_nexus707\Desktop\BYPAZZ\BinderProject\obj\Debug\BinderProject.pdb

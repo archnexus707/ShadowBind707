@@ -1,3 +1,8 @@
-bypass.ps1
-bin/
-obj/
+# Visual Studio cache/db files
+*.db
+*.db-shm
+*.db-wal
+
+# Visual Studio workspace and layout files
+*.suo
+DocumentLayout*.json
